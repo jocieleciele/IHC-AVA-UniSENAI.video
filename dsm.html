@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conteúdo do Curso - Desenvolvimento de Sistemas Móveis</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f9fc;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    .sidebar {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 300px;
+    }
+    .hide-btn {
+      color: #0056b3;
+      cursor: pointer;
+      font-weight: bold;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+    .sidebar-content {
+      display: block;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .btn-card {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #064c63;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    @media (min-width: 700px) {
+      .container {
+        display: flex;
+        gap: 30px;
+      }
+      .sidebar {
+        min-width: 280px;
+      }
+    }
+  </style>
+  <script>
+    function toggleSidebar() {
+      const content = document.getElementById('sidebar-content');
+      content.style.display = content.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</head>
+<body>
+  <h1>Conteúdo do Curso</h1>
+  <div class="container">
+    <div class="sidebar">
+      <span class="hide-btn" onclick="toggleSidebar()">Esconder</span>
+      <div id="sidebar-content" class="sidebar-content">
+        <h2>Informações</h2>
+        <p><strong>Unidade Curricular:</strong> Desenvolvimento de Sistemas Móveis</p>
+        <p><strong>Carga Horária:</strong> 40 horas</p>
+        <p><strong>Começa em:</strong> 08/09/2025</p>
+        <p><strong>Termina em:</strong> 18/10/2025</p>
+        <hr>
+        <a href="#" class="btn-card">Ver participantes</a><br><br>
+        <a href="#" class="btn-card">Roteiro de estudos</a><br><br>
+        <a href="#" class="btn-card">Biblioteca Virtual Universitária</a><br><br>
+        <a href="#" class="btn-card">Sala de ambientação</a><br><br>
+        <a href="#" class="btn-card">Via FlowEAD – UniSENAI Digital</a>
+      </div>
+    </div>
+    <div style="flex:1">
+      <div class="cards">
+        <div class="card">
+          <h3>Boas-vindas</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Tira dúvidas</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Material didático</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Material acessível</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Estudos a distância</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Encontros</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Material complementar</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Avaliação complementar</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+        <div class="card">
+          <h3>Notas</h3>
+          <a href="#" class="btn-card">Acessar</a>
+        </div>
+      </div>
+      <div style="margin-top:30px;">
+        <h2>Datas de Entrega</h2>
+        <div style="background:#fff; border-radius:12px; padding:15px; box-shadow:0 2px 6px rgba(0,0,0,0.08); margin-bottom:10px;">
+          <strong>Desafio 1 - Desenvolvimento de Sistemas Móveis - App de Controle de Tarefas</strong><br>
+          <span>Aberto: 08/09/2025</span><br>
+          <span>Vencimento: 25/09/2025</span>
+        </div>
+        <div style="background:#fff; border-radius:12px; padding:15px; box-shadow:0 2px 6px rgba(0,0,0,0.08); margin-bottom:10px;">
+          <strong>Desafio 2 - Desenvolvimento de Sistemas Móveis - Relatório de Usabilidade</strong><br>
+          <span>Aberto: 15/09/2025</span><br>
+          <span>Vencimento: 05/10/2025</span>
+        </div>
+        <div style="background:#fff; border-radius:12px; padding:15px; box-shadow:0 2px 6px rgba(0,0,0,0.08);">
+          <strong>Avaliação Final - Desenvolvimento de Sistemas Móveis</strong><br>
+          <span>Aberto: 10/10/2025</span><br>
+          <span>Vencimento: 18/10/2025</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
